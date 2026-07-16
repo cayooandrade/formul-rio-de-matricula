@@ -32,7 +32,7 @@
                     </div>
 
                     <div class="input-wrapper">
-                        <label for="">Data de nascimento</label>
+                        <label for="birth">Data de nascimento</label>
                         <input type="date" id="birth" name="birth" lang="pt-BR">
                     </div>
 
@@ -134,18 +134,25 @@
                 <fieldset class="enroll-options">
                     <legend>Opções de matrícula</legend>
 
-                    <div class="radio-wrapper">
-                        <div class="radio-inner">
-                            <input type="radio" name="study-shift" value="morning" id="morning">
-                            <img src="assets/icons/sun-cloud-02.svg" alt="Icone de sol com nuvem">
-                            <label for="morning">Manhã</label>
+                    <div class="input-wrapper">
+                        <label>Selecione o turno de estudo</label>
+
+                        <div class="radio-wrapper">
+                            <div class="radio-inner">
+                                <div class="radio-image"></div>
+                                <input type="radio" name="study-shift" value="morning" id="morning">
+                                <img src="assets/icons/sun-cloud-02.svg" alt="Icone de sol com nuvem">
+                                <label for="morning">Manhã</label>
+                            </div>
+    
+                            <div class="radio-inner">
+                                <div class="radio-image"></div>
+                                <input type="radio" name="study-shift" value="evening" id="evening">
+                                <img src="assets/icons/sun-02.svg" alt="Icone de sol">
+                                <label for="morning">Tarde</label>
+                            </div>
                         </div>
 
-                        <div class="radio-inner">
-                            <input type="radio" name="study-shift" value="evening" id="evening">
-                            <img src="assets/icons/sun-02.svg" alt="Icone de sol">
-                            <label for="morning">Tarde</label>
-                        </div>
                     </div>
                 </fieldset>
             </form>

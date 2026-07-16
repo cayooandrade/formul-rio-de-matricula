@@ -116,7 +116,7 @@
     
                         <div class="input-wrapper">
                             <label for="phone">Telefone</label>
-                            <input type="tel" id="phone" name="phone"
+                            <input type="tel" id="phone" name="phone" autocomplete="phone"
                             placeholder="(10) 9 8765-4321">
                         </div>
     
@@ -135,7 +135,7 @@
                         <legend>Opções de matrícula</legend>
     
                         <div class="input-wrapper">
-                            <label>Selecione o turno de estudo</label>
+                            <label for="morning">Selecione o turno de estudo</label>
     
                             <div class="radio-wrapper">
                                 <div class="radio-inner">
@@ -156,8 +156,8 @@
                         </div>
     
                         <div class="input-wrapper">
-                            <label>Em qual esporte você gostaria de inscrever seu filho?</label>
-    
+                            <label for="football">Em qual esporte você gostaria de inscrever seu filho?</label>
+                            
                             <div class="radio-wrapper">
                                 <div class="radio-inner">
                                     <div class="radio-image"></div>
@@ -209,6 +209,14 @@
                             </div>
                         </div>
                     </fieldset>
+
+                    <div class="terms-wrapper input-wrapper checkbox-wrapper">
+                        <div class="checkbox-image"></div>
+                        <input type="checkbox" name="terms" id="therms">
+                        <label for="terms">
+                            Declaro que li e concordo com os <strong>Termos e Condições</strong> e com a <strong>Política de Privacidade</strong> da escola Estrela do Amanhã. 
+                        </label>
+                    </div>
                 </form>
             </div>
         </main>
